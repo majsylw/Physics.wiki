@@ -6,7 +6,7 @@
 3. Rotational motion
 4. Harmonic motion, gravitational field
 5. Relativistic phenomena
-6. Midterm, Basics of Thermodynamics
+6. Basics of Thermodynamics
 7. Principles of Thermodynamics
 8. Kinetic theory of matter
 9. Electrostatics
@@ -14,5 +14,5 @@
 11. Magnetic field
 12. Vibrations and electromagnetic waves
 13. Optics 
-14. Final test, Quantum nature of radiation
+14. Quantum nature of radiation
 15. Nuclear Physics
