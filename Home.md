@@ -1,7 +1,7 @@
 ## Outline
 
-[0. Fundamental Concepts](https://github.com/majsylw/Physics/wiki/0.-Fundamental-Concepts)
-[1. Motion phenomena - 1D Kinematics](https://github.com/majsylw/Physics/wiki/1.-1D-Kinematics)
+0. [Fundamental Concepts](https://github.com/majsylw/Physics/wiki/0.-Fundamental-Concepts)
+1. [Motion phenomena - 1D Kinematics](https://github.com/majsylw/Physics/wiki/1.-1D-Kinematics)
 2. Motion phenomena - Dynamics
 3. Rotational motion
 4. Harmonic motion, gravitational field
