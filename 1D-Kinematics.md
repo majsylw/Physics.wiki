@@ -1,0 +1,29 @@
+Kinematics is the science of describing the motion of objects using words, diagrams, numbers, graphs, and equations. Kinematics is a branch of mechanics. The goal of any study of kinematics is to develop sophisticated mental models that serve to describe (and ultimately, explain) the motion of real-world objects.
+
+# Scalars and Vectors
+Physics is a mathematical science. The underlying concepts and principles have a mathematical basis. Throughout the course of our study of physics, we will encounter a variety of concepts that have a mathematical basis associated with them. While our emphasis will often be upon the conceptual nature of physics, we will give considerable and persistent attention to its mathematical aspect.
+
+The motion of objects can be described by words. Even a person without a background in physics has a collection of words that can be used to describe moving objects. Words and phrases such as going fast, stopped, slowing down, speeding up, and turning provide a sufficient vocabulary for describing the motion of objects. In physics, we use these words and many more. We will be expanding upon this vocabulary list with words such as distance, displacement, speed, velocity, and acceleration. As we will soon see, these words are associated with mathematical quantities that have strict definitions. The mathematical quantities that are used to describe the motion of objects can be divided into two categories. The quantity is either a vector or a scalar. These two categories can be distinguished from one another by their distinct definitions:
+
+Scalars are quantities that are fully described by a magnitude (or numerical value) alone.
+Vectors are quantities that are fully described by both a magnitude and a direction.
+The remainder of this lesson will focus on several examples of vector and scalar quantities (distance, displacement, speed, velocity, and acceleration). As you proceed through the lesson, give careful attention to the vector and scalar nature of each quantity. As we proceed through other units at The Physics Classroom Tutorial and become introduced to new mathematical quantities, the discussion will often begin by identifying the new quantity as being either a vector or a scalar.
+
+# Distance and Displacement
+Distance and displacement are two quantities that may seem to mean the same thing yet have distinctly different definitions and meanings.
+
+- Distance is a scalar quantity that refers to "how much ground an object has covered" during its motion.
+- Displacement is a vector quantity that refers to "how far out of place an object is"; it is the object's overall change in position.
+
+# Speed and Velocity
+Just as distance and displacement have distinctly different meanings (despite their similarities), so do speed and velocity. Speed is a scalar quantity that refers to "how fast an object is moving." Speed can be thought of as the rate at which an object covers distance. A fast-moving object has a high speed and covers a relatively large distance in a short amount of time. Contrast this to a slow-moving object that has a low speed; it covers a relatively small amount of distance in the same amount of time. An object with no movement at all has a zero speed.
+
+Velocity is a vector quantity that refers to "the rate at which an object changes its position." Imagine a person moving rapidly - one step forward and one step back - always returning to the original starting position. While this might result in a frenzy of activity, it would result in a zero velocity. Because the person always returns to the original position, the motion would never result in a change in position. Since velocity is defined as the rate at which the position changes, this motion results in zero velocity. If a person in motion wishes to maximize their velocity, then that person must make every effort to maximize the amount that they are displaced from their original position. Every step must go into moving that person further from where he or she started. For certain, the person should never change directions and begin to return to the starting position.
+
+Velocity is a vector quantity. As such, velocity is direction aware. When evaluating the velocity of an object, one must keep track of direction. It would not be enough to say that an object has a velocity of 55 mi/hr. One must include direction information in order to fully describe the velocity of the object. For instance, you must describe an object's velocity as being 55 mi/hr, east. This is one of the essential differences between speed and velocity. Speed is a scalar quantity and does not keep track of direction; velocity is a vector quantity and is direction aware.
+
+# Acceleration
+An often confused quantity, acceleration has a meaning much different than the meaning associated with it by sports announcers and other individuals. The definition of acceleration is:
+
+Acceleration is a vector quantity that is defined as the rate at which an object changes its velocity. An object is accelerating if it is changing its velocity.
+Sports announcers will occasionally say that a person is accelerating if he/she is moving fast. Yet acceleration has nothing to do with going fast. A person can be moving very fast and still not be accelerating. Acceleration has to do with changing how fast an object is moving. If an object is not changing its velocity, then the object is not accelerating. The data at the right are representative of a northward-moving accelerating object. The velocity is changing over the course of time. In fact, the velocity is changing by a constant amount - 10 m/s - in each second of time. Anytime an object's velocity is changing, the object is said to be accelerating; it has an acceleration.
