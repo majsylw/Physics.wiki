@@ -1,6 +1,6 @@
 ## Outline
 
-0. Introduction - Physics rules the world
+0. Fundamental Concepts
 1. Motion phenomena - Kinematics
 2. Motion phenomena - Dynamics
 3. Rotational motion
