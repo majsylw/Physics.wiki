@@ -13,6 +13,3 @@
 10. Electric current
 11. Magnetic field
 12. Vibrations and electromagnetic waves
-13. Optics 
-14. Quantum nature of radiation
-15. Nuclear Physics
