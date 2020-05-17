@@ -6,9 +6,9 @@
 3. [Rotational motion](https://github.com/majsylw/Physics/wiki/3.-Rotational-motion)
 4. [Harmonic motion, gravitational field](https://github.com/majsylw/Physics/wiki/4.-Harmonic-motion,-gravitational-field)
 5. [Relativistic phenomena](https://github.com/majsylw/Physics/wiki/5.-Relativistic-phenomena)
-6. Basics of Thermodynamics
+6. [Basics of Thermodynamics](https://github.com/majsylw/Physics/wiki/6.-Basics-of-Thermodynamics)
 7. Principles of Thermodynamics
-8. Kinetic theory of matter
+8. Static Fluid
 9. Electrostatics
 10. Electric current
 11. Magnetic field
