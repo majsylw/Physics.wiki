@@ -9,7 +9,7 @@
 6. [Basics of Thermodynamics](https://github.com/majsylw/Physics/wiki/6.-Basics-of-Thermodynamics)
 7. [Principles of Thermodynamics](https://github.com/majsylw/Physics/wiki/7.-Principles-of-Thermodynamics)
 8. [Static Fluids](https://github.com/majsylw/Physics/wiki/8.-Static-Fluids)
-9. Electrostatics
+9. [Electrostatics](https://github.com/majsylw/Physics/wiki/9.-Electrostatics)
 10. Electric current
 11. Magnetic field
-12. Vibrations and electromagnetic waves
+12. Electromagnetic waves
