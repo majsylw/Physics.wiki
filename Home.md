@@ -11,5 +11,5 @@
 8. [Static Fluids](https://github.com/majsylw/Physics/wiki/8.-Static-Fluids)
 9. [Electrostatics](https://github.com/majsylw/Physics/wiki/9.-Electrostatics)
 10. [Electric current](https://github.com/majsylw/Physics/wiki/A.-Electric-current)
-11. Magnetic field
-12. Electromagnetic waves
+11. [Magnetic field](https://github.com/majsylw/Physics/wiki/B.-Magnetic-field)
+12. [Electromagnetic waves](https://github.com/majsylw/Physics/wiki/C.-Electromagnetic-waves)
