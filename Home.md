@@ -7,7 +7,7 @@
 4. [Harmonic motion, gravitational field](https://github.com/majsylw/Physics/wiki/4.-Harmonic-motion,-gravitational-field)
 5. [Relativistic phenomena](https://github.com/majsylw/Physics/wiki/5.-Relativistic-phenomena)
 6. [Basics of Thermodynamics](https://github.com/majsylw/Physics/wiki/6.-Basics-of-Thermodynamics)
-7. Principles of Thermodynamics
+7. [Principles of Thermodynamics](https://github.com/majsylw/Physics/wiki/7.-Principles-of-Thermodynamics)
 8. Static Fluids
 9. Electrostatics
 10. Electric current
